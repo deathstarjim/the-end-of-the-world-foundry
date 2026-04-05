@@ -1,0 +1,40 @@
+{
+  "authors": [
+    {
+      "name": "Olivier Grech",
+      "flags": {}
+    }
+  ],
+  "background": "systems/the-end-of-the-world/assets/background.jpg",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "description": "The End of the World",
+  "download": "https://github.com/deathstarjim/the-end-of-the-world-foundry/archive/refs/heads/main.zip",
+  "esmodules": [
+    "module/the-end-of-the-world.js"
+  ],
+  "id": "the-end-of-the-world",
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json",
+      "flags": {}
+    },
+    {
+      "lang": "fr",
+      "name": "French",
+      "path": "lang/fr.json",
+      "flags": {}
+    }
+  ],
+  "manifest": "https://raw.githubusercontent.com/deathstarjim/the-end-of-the-world-foundry/main/system.json",
+  "styles": [
+    "css/the-end-of-the-world.css"
+  ],
+  "title": "The End of the World",
+  "url": "https://github.com/deathstarjim/the-end-of-the-world-foundry",
+  "version": "1.4.0"
+}

@@ -1,0 +1,122 @@
+{
+  "Actor": {
+    "types": [
+      "character",
+      "npc"
+    ],
+    "character": {
+      "categories": {
+        "physical": {
+          "label": "THEENDOFTHEWORLD.Physical",
+          "stress": 0,
+          "characteristics": {
+            "dexterity": {
+              "label": "THEENDOFTHEWORLD.Dexterity",
+              "value": 0
+            },
+            "vitality": {
+              "label": "THEENDOFTHEWORLD.Vitality",
+              "value": 0
+            }
+          }
+        },
+        "mental": {
+          "label": "THEENDOFTHEWORLD.Mental",
+          "stress": 0,
+          "characteristics": {
+            "logic": {
+              "label": "THEENDOFTHEWORLD.Logic",
+              "value": 0
+            },
+            "willpower": {
+              "label": "THEENDOFTHEWORLD.Willpower",
+              "value": 0
+            }
+          }
+        },
+        "social": {
+          "label": "THEENDOFTHEWORLD.Social",
+          "stress": 0,
+          "characteristics": {
+            "charisma": {
+              "label": "THEENDOFTHEWORLD.Charisma",
+              "value": 0
+            },
+            "empathy": {
+              "label": "THEENDOFTHEWORLD.Empathy",
+              "value": 0
+            }
+          }
+        }
+      }
+    },
+    "npc": {
+      "description": "",
+      "categories": {
+        "physical": {
+          "label": "THEENDOFTHEWORLD.Physical",
+          "stress": 0,
+          "characteristics": {
+            "dexterity": {
+              "label": "THEENDOFTHEWORLD.Dexterity",
+              "value": 1
+            },
+            "vitality": {
+              "label": "THEENDOFTHEWORLD.Vitality",
+              "value": 1
+            }
+          }
+        },
+        "mental": {
+          "label": "THEENDOFTHEWORLD.Mental",
+          "stress": 0,
+          "characteristics": {
+            "logic": {
+              "label": "THEENDOFTHEWORLD.Logic",
+              "value": 1
+            },
+            "willpower": {
+              "label": "THEENDOFTHEWORLD.Willpower",
+              "value": 1
+            }
+          }
+        },
+        "social": {
+          "label": "THEENDOFTHEWORLD.Social",
+          "stress": 0,
+          "characteristics": {
+            "charisma": {
+              "label": "THEENDOFTHEWORLD.Charisma",
+              "value": 1
+            },
+            "empathy": {
+              "label": "THEENDOFTHEWORLD.Empathy",
+              "value": 1
+            }
+          }
+        }
+      }
+    }
+  },
+  "Item": {
+    "types": [
+      "feature",
+      "trauma",
+      "equipment"
+    ],
+    "feature": {
+      "categorie": "",
+      "type": "positive"
+    },
+    "trauma": {
+      "categorie": "",
+      "type": "noTrauma"
+    },
+    "equipment": {
+      "type": "commonGear",
+      "dice": 0,
+      "damage": 0,
+      "resistance": 0
+    }
+  }
+}
