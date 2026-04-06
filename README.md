@@ -1,17 +1,34 @@
-# Foundry Virtual Tabletop The End of the World System
+# Foundry Virtual Tabletop — The End of the World System
 
-This package for [Foundry Virtual Tabletop](https://foundryvtt.com/) lets you play the role-playing game [The End of the World](https://www.fantasyflightgames.com/en/news/2016/8/19/its-the-end-of-the-world/), originally published by Fantasy Flight Games (the English version of the game is no longer published at the moment).
+This package for [Foundry Virtual Tabletop](https://foundryvtt.com/) lets you play the role-playing game [The End of the World](https://www.fantasyflightgames.com/en/news/2016/8/19/its-the-end-of-the-world/), originally published by Fantasy Flight Games (the English version of the game is no longer in print).
 
 **This package is fan-made and is not affiliated with Fantasy Flight Games.**
 
-You can support me if you like my work:
+## Based On
 
-[![Buy Me a Coffee](./bmc-button.svg)](https://www.buymeacoffee.com/oliviergrech)
+This system is based on the original Foundry VTT implementation by Olivier Grech, available at:
+[https://gitlab.com/olivier-grech/the-end-of-the-world](https://gitlab.com/olivier-grech/the-end-of-the-world)
+
+All credit for the original system design and implementation goes to Olivier Grech. This fork updates the system to be compatible with **Foundry VTT v13+**.
+
+## Changes from the Original
+
+- Updated to Foundry VTT v13 compatibility (ApplicationV2 / HandlebarsApplicationMixin, updated APIs throughout)
+- Roll dialog pre-populates positive and negative dice counts based on the clicked characteristic, equipped weapons, active features, and traumas
+- Added NPC/Threat actor type with its own character sheet (characteristics, stress gauges, abilities, equipment, GM notes)
+- Portrait image is clickable to open a file picker, and syncs to the prototype token automatically
+- All item and actor fields auto-save on change
+- CSS readability fixes for light-background dialogs and sheets
+- Language keys added for all actor and item types
 
 ## Features
 
-- Character sheet.
-- Automated roll system. Click on a characteristic name to open a roll dialog.
+- Character sheet with Physical, Mental, and Social categories
+- Automated roll system — click any characteristic to open a pre-populated roll dialog
+- White (positive) and black (negative) d6 dice pools with automatic cancellation
+- Stress gauges and trauma tracking per category
+- Equipment, feature, and trauma item sheets
+- NPC sheet for threats and enemies
 
 ## Screenshots
 
