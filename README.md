@@ -30,6 +30,13 @@ All credit for the original system design and implementation goes to Olivier Gre
 - Equipment, feature, and trauma item sheets
 - NPC sheet for threats and enemies
 
+## Reporting Issues
+
+If you encounter a bug or something doesn't work as expected, please open an issue on GitHub:
+[https://github.com/deathstarjim/the-end-of-the-world-foundry/issues](https://github.com/deathstarjim/the-end-of-the-world-foundry/issues)
+
+Please include your Foundry VTT version and a brief description of what went wrong.
+
 ## Screenshots
 
 ![Screenshot](screenshots/screenshot.jpg)
